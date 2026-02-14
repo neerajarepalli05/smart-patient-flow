@@ -1,0 +1,4 @@
+project_id = "haykrvefooteqsocquqr"
+
+[functions.triage]
+verify_jwt = false
